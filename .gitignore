@@ -1,0 +1,6 @@
+# Local packaging output
+*.zip
+*.sha256
+
+# macOS
+.DS_Store
